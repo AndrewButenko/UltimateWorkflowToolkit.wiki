@@ -10,3 +10,7 @@ Main goal of this toolkit is provide the list of custom workflow activities to e
 6. Case (Close Case, Get Case Resolution record of Closed Case).
 
 If I missed any standard operation feel free to get in touch with me and request new action for missed operation.
+
+Wiki articles regarding usage of steps:
+
+[Address Geocoding](/a33ik/UltimateWorkflowToolkit/wiki/Address-Geocoding)
