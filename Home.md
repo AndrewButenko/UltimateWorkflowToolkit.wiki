@@ -14,5 +14,7 @@ If I missed any standard operation feel free to get in touch with me and request
 Wiki articles regarding usage of steps:
 
 [Address Geocoding](/a33ik/UltimateWorkflowToolkit/wiki/Address-Geocoding)
+
 [File Conversion](/a33ik/UltimateWorkflowToolkit/wiki/Convert-File-(from-attachments))
+
 [File Renaming](/a33ik/UltimateWorkflowToolkit/wiki/Rename-file-(from-attachments))
