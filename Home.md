@@ -15,6 +15,8 @@ Wiki articles regarding usage of steps:
 
 [Address Geocoding](/a33ik/UltimateWorkflowToolkit/wiki/Address-Geocoding)
 
+[Duplicate Detection Check](/a33ik/UltimateWorkflowToolkit/wiki/Duplicate-Detection-Check)
+
 [File Conversion](/a33ik/UltimateWorkflowToolkit/wiki/Convert-File-(from-attachments))
 
 [File Renaming](/a33ik/UltimateWorkflowToolkit/wiki/Rename-file-(from-attachments))
