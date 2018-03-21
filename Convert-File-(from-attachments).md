@@ -7,7 +7,7 @@ To use "Convert File" step open open Workflow/Action where you plan to use it an
 
 After step is added click "Set Properties" to configure step:
 1. Check if you want to replace existing file with converted version using "Replace Original File" property.
-2. Set reference to record file you want to convert belongs to using "Record Reference" property.
+2. Set reference to record file you want to convert belongs to using "[Record Reference](/a33ik/UltimateWorkflowToolkit/wiki/Record-Reference---polymorphic-lookup)" property.
 3. Set file to be converted using "Current File Name" property.
 4. Set name for a new file using "Resulting File Name" property. Note that file extension will be used as a target format for file.
 
