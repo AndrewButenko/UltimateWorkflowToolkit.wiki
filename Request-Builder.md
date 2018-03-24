@@ -25,5 +25,7 @@ Here is not you can add field-by-field to request object:
 [[Images/RequestBuilder/ConfigureStep2.png]]
 
 If you want to add field with "null" value use "Set Field to Null" Step.
+
 If you want to add lookup field - use "Set Lookup Field" and pass to "Field Value" [Record Reference](/a33ik/UltimateWorkflowToolkit/wiki/Record-Reference---polymorphic-lookup) value.
+
 If you want to add optionset field - use "Set OptionSet Field" and pass "Whole Number" value to "Field Value".
