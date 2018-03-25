@@ -16,4 +16,6 @@ To use first approach (through relationship) you have to pass [Record Reference]
 
 To use "Public View" or "Private View" all you need is just select correspond view in lookup window.
 
+[[Images/BulkOperations/PublicView.png]]
+
 To use "FetchXml Query" just enter created FetchXml into correspond input (to build FetchXml Query you can use either Advanced Find or [FetchXml Builder](https://fxb.xrmtoolbox.com/) plugin of XrmToolbox).
