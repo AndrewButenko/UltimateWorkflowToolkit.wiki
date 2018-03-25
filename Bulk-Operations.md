@@ -4,7 +4,7 @@ There are 4 Bulk Operations in UWT at the moment:
 3. Distribute Workflow
 4. Update Records
 
-Here is their common part defining of records' scope on which bulk operations is executed - there are 4 ways to define this set (choose one that fits your situation):
+Here is their common part - defining of records' scope on which bulk operation is executed - there are 4 ways to define this set (choose one that fits your situation):
 * Get records through relationship (1-N or N-N) related to record provided
 * Get records from public view
 * Get records from private view
